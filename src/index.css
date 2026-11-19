@@ -1,0 +1,181 @@
+@import "tailwindcss";
+
+/* ==============================
+   ROOT VARIABLES
+================================ */
+
+:root {
+  --bg-primary: #080b14;
+  --bg-secondary: #101525;
+
+  --color-primary: #8b5cf6;
+  --color-secondary: #22d3ee;
+
+  --text-primary: #ffffff;
+  --text-secondary: #a1a1aa;
+}
+
+/* ==============================
+   GLOBAL RESET
+================================ */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  width: 100%;
+  scroll-behavior: auto;
+  scroll-padding-top: 90px;
+}
+
+body {
+  width: 100%;
+  min-height: 100vh;
+
+  background: var(--bg-primary);
+  color: var(--text-primary);
+
+  font-family: "Inter", sans-serif;
+
+  overflow-x: hidden;
+
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* ==============================
+   TYPOGRAPHY
+================================ */
+
+h1,
+h2,
+h3,
+h4 {
+  font-family: "Space Grotesk", sans-serif;
+}
+
+::selection {
+  background: var(--color-primary);
+  color: white;
+}
+
+/* ==============================
+   ELEMENT DEFAULTS
+================================ */
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+button {
+  cursor: pointer;
+  font: inherit;
+}
+
+img {
+  max-width: 100%;
+}
+
+/* ==============================
+   MAIN CONTAINER
+================================ */
+
+.container-custom {
+  width: 90%;
+  max-width: 1200px;
+  margin-inline: auto;
+}
+
+/* ==============================
+   GRADIENT TEXT
+================================ */
+
+.gradient-text {
+  background: linear-gradient(
+    90deg,
+    #8b5cf6,
+    #22d3ee
+  );
+
+  -webkit-background-clip: text;
+  background-clip: text;
+
+  color: transparent;
+}
+
+/* ==============================
+   GLASS CARD
+================================ */
+
+.glass-card {
+  background: rgba(255, 255, 255, 0.04);
+
+  border: 1px solid rgba(255, 255, 255, 0.1);
+
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+
+  border-radius: 16px;
+}
+
+/* ==============================
+   GRADIENT BUTTON
+================================ */
+
+.gradient-button {
+  background: linear-gradient(
+    90deg,
+    #8b5cf6,
+    #6366f1
+  );
+
+  padding: 12px 24px;
+
+  border-radius: 8px;
+
+  transition: transform 0.3s ease;
+}
+
+.gradient-button:hover {
+  transform: translateY(-3px);
+}
+
+/* ==============================
+   SECTION NAVIGATION
+================================ */
+
+section {
+  scroll-margin-top: 90px;
+}
+
+/* ==============================
+   ACCESSIBILITY
+================================ */
+
+:focus-visible {
+  outline: 2px solid var(--color-secondary);
+  outline-offset: 4px;
+}
+
+/* ==============================
+   REDUCED MOTION
+================================ */
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+#home {
+  padding-top: 140px !important;
+}
