@@ -19,11 +19,11 @@ function Hero() {
   useMagneticEffect(heroRef);
 
   return (
-   <section
-  ref={heroRef}
-  id="home"
-  className="relative min-h-screen flex items-center overflow-hidden pt-24 pb-8 sm:pt-28 sm:pb-10 lg:py-12"
->
+    <section
+      ref={heroRef}
+      id="home"
+      className="relative min-h-0 lg:min-h-screen flex items-start lg:items-center overflow-hidden pt-24 pb-8 sm:pt-28 sm:pb-10 lg:py-12"
+    >
       {/* Background Effects */}
       <div
         data-hero="glow"
@@ -37,7 +37,7 @@ function Hero() {
       />
 
       {/* Main Container */}
-      <div className="container-custom relative z-10 grid grid-cols-1 lg:grid-cols-2 gap-6 sm:gap-8 lg:gap-16 items-center">
+      <div className="container-custom relative z-10 grid grid-cols-1 lg:grid-cols-2 gap-5 sm:gap-7 lg:gap-16 items-center">
 
         {/* Left Content */}
         <div className="hero-content relative z-10">
@@ -81,9 +81,12 @@ function Hero() {
           {/* Description */}
           <p
             data-hero="description"
-            className="text-gray-400 leading-7 sm:leading-8 mt-5 max-w-lg text-sm sm:text-base">
-            I'm an ECE graduate and Full Stack Developer skilled in building responsive web applications, developing backend systems, 
-            designing REST APIs, system architecture, and API testing. Passionate about creating efficient and scalable digital solutions.
+            className="text-gray-400 leading-7 sm:leading-8 mt-5 max-w-lg text-sm sm:text-base"
+          >
+            I'm an ECE graduate and Full Stack Developer skilled in building
+            responsive web applications, developing backend systems,
+            designing REST APIs, system architecture, and API testing.
+            Passionate about creating efficient and scalable digital solutions.
           </p>
 
           {/* Action Buttons */}
@@ -143,7 +146,7 @@ function Hero() {
         </div>
 
         {/* Right Visual */}
-        <div className="hero-visual relative flex justify-center items-center w-full mt-2 lg:mt-0">
+        <div className="hero-visual relative flex justify-center items-center w-full mt-0 lg:mt-0">
 
           {/* Profile Background Glow */}
           <div

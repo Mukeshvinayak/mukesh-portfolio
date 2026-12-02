@@ -25,6 +25,10 @@
   box-sizing: border-box;
 }
 
+/* ==============================
+   HTML & BODY
+================================ */
+
 html {
   width: 100%;
   scroll-behavior: auto;
@@ -78,6 +82,7 @@ button {
 
 img {
   max-width: 100%;
+  height: auto;
 }
 
 /* ==============================
@@ -173,28 +178,5 @@ section {
     animation-duration: 0.01ms !important;
     animation-iteration-count: 1 !important;
     transition-duration: 0.01ms !important;
-  }
-}
-
-#home {
-  padding-top: 140px !important;
-}
-/* Consistent portfolio section spacing */
-section:not(#home) {
-  padding-top: 64px;
-  padding-bottom: 64px;
-}
-
-@media (max-width: 640px) {
-  section:not(#home) {
-    padding-top: 48px;
-    padding-bottom: 48px;
-  }
-}
-
-@media (min-width: 1024px) {
-  section:not(#home) {
-    padding-top: 80px;
-    padding-bottom: 80px;
   }
 }
