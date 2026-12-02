@@ -23,7 +23,7 @@ function Hero() {
   ref={heroRef}
   id="home"
  className="relative min-h-screen flex items-start lg:items-center
-overflow-hidden pt-32 pb-12 sm:pt-36 sm:pb-16 lg:py-20"
+overflow-hidden pt-32 pb-8 sm:pt-36 sm:pb-10 lg:py-16"
 >
       {/* Background Effects */}
       <div
