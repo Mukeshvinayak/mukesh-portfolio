@@ -19,10 +19,10 @@ function Hero() {
   useMagneticEffect(heroRef);
 
   return (
-    <section
+   <section
   ref={heroRef}
- className="relative min-h-screen flex items-center
-overflow-hidden pt-24 pb-8 sm:pt-28 sm:pb-10 lg:py-12"
+  id="home"
+  className="relative min-h-screen flex items-center overflow-hidden pt-24 pb-8 sm:pt-28 sm:pb-10 lg:py-12"
 >
       {/* Background Effects */}
       <div
@@ -37,7 +37,7 @@ overflow-hidden pt-24 pb-8 sm:pt-28 sm:pb-10 lg:py-12"
       />
 
       {/* Main Container */}
-      <div className="container-custom relative z-10 grid grid-cols-1 lg:grid-cols-2 gap-10 sm:gap-14 lg:gap-16 items-center">
+      <div className="container-custom relative z-10 grid grid-cols-1 lg:grid-cols-2 gap-6 sm:gap-8 lg:gap-16 items-center">
 
         {/* Left Content */}
         <div className="hero-content relative z-10">
@@ -154,7 +154,7 @@ overflow-hidden pt-24 pb-8 sm:pt-28 sm:pb-10 lg:py-12"
           {/* Profile Image */}
           <div
             data-hero="image"
-            className="relative z-10 w-full max-w-[260px] sm:max-w-[320px] md:max-w-[360px] lg:max-w-[400px] aspect-square rounded-3xl border border-purple-500/30 p-2 bg-white/5 backdrop-blur-sm shadow-[0_0_60px_rgba(139,92,246,0.15)]"
+            className="relative z-10 w-full max-w-[220px] sm:max-w-[280px] md:max-w-[360px] lg:max-w-[400px] aspect-square rounded-3xl border border-purple-500/30 p-2 bg-white/5 backdrop-blur-sm shadow-[0_0_60px_rgba(139,92,246,0.15)]"
           >
             <img
               src={profileImage}
