@@ -10,7 +10,7 @@ function About() {
     <section
       ref={aboutRef}
       id="about"
-      className="relative py-12 sm:py-16 lg:py-20 overflow-hidden"
+      className="relative py-16 sm:py-20 lg:py-24 overflow-hidden"
     >
       <div className="container-custom">
 
