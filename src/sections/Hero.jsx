@@ -21,8 +21,7 @@ function Hero() {
   return (
     <section
   ref={heroRef}
-  id="home"
-className="relative min-h-screen flex items-start lg:items-center
+ className="relative min-h-screen flex items-center
 overflow-hidden pt-24 pb-8 sm:pt-28 sm:pb-10 lg:py-12"
 >
       {/* Background Effects */}
